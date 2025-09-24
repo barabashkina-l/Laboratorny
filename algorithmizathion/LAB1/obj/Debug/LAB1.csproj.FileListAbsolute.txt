@@ -1,0 +1,16 @@
+C:\Users\Lidia\Desktop\laboratorny\algorithmizathion\LAB1\bin\Debug\LAB1.exe
+C:\Users\Lidia\Desktop\laboratorny\algorithmizathion\LAB1\bin\Debug\LAB1.pdb
+C:\Users\Lidia\Desktop\laboratorny\algorithmizathion\LAB1\bin\Debug\Tao.FreeGlut.dll
+C:\Users\Lidia\Desktop\laboratorny\algorithmizathion\LAB1\bin\Debug\Tao.OpenGl.dll
+C:\Users\Lidia\Desktop\laboratorny\algorithmizathion\LAB1\bin\Debug\Tao.Platform.Windows.dll
+C:\Users\Lidia\Desktop\laboratorny\algorithmizathion\LAB1\bin\Debug\Tao.FreeGlut.xml
+C:\Users\Lidia\Desktop\laboratorny\algorithmizathion\LAB1\bin\Debug\Tao.OpenGl.xml
+C:\Users\Lidia\Desktop\laboratorny\algorithmizathion\LAB1\bin\Debug\Tao.Platform.Windows.xml
+C:\Users\Lidia\Desktop\laboratorny\algorithmizathion\LAB1\obj\Debug\LAB1.csproj.AssemblyReference.cache
+C:\Users\Lidia\Desktop\laboratorny\algorithmizathion\LAB1\obj\Debug\LAB1.Form1.resources
+C:\Users\Lidia\Desktop\laboratorny\algorithmizathion\LAB1\obj\Debug\LAB1.Properties.Resources.resources
+C:\Users\Lidia\Desktop\laboratorny\algorithmizathion\LAB1\obj\Debug\LAB1.csproj.GenerateResource.cache
+C:\Users\Lidia\Desktop\laboratorny\algorithmizathion\LAB1\obj\Debug\LAB1.csproj.CoreCompileInputs.cache
+C:\Users\Lidia\Desktop\laboratorny\algorithmizathion\LAB1\obj\Debug\LAB1.csproj.Up2Date
+C:\Users\Lidia\Desktop\laboratorny\algorithmizathion\LAB1\obj\Debug\LAB1.exe
+C:\Users\Lidia\Desktop\laboratorny\algorithmizathion\LAB1\obj\Debug\LAB1.pdb
